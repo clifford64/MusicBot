@@ -18,8 +18,9 @@ A Discord music bot you run yourself. Fork of [arif-banai/MusicBot](https://gith
 
 ## Running with Docker (recommended)
 
-Image: `ghcr.io/clifford64/musicbot` — use `latest`, or pin a version tag such as `0.8.1` for production.
+Image: `ghcr.io/clifford64/musicbot` — use `latest`, or pin a version tag such as `0.10.0` for production.
 Multi-arch (amd64/arm64). [Published images](https://github.com/clifford64/MusicBot/pkgs/container/musicbot).
+[Setup guide](https://arif-banai.github.io/MusicBot/setup/) · [Docker](https://arif-banai.github.io/MusicBot/setup/docker/) · [Unraid](https://arif-banai.github.io/MusicBot/setup/unraid/)
 
 Mount a folder at `/musicbot` for `config.txt`, settings and playlists. On first run the bot generates a default
 `config.txt` there — add your Discord bot token before the next start.
