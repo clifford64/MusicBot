@@ -34,7 +34,7 @@ All feature work happens in short-lived branches that are merged back to `master
    - Use for: Testing dependency updates, experimenting with forks, evaluating new libraries
 
 5. **`release/<version>`** - Release stabilization (optional)
-   - Examples: `release/0.6.3`, `release/0.6.3-rc1`
+   - Examples: `release/0.6.3`, `release/0.6.3-rc1`, `release/0.11.0-rc.1`
    - Use for: Stabilizing a release, release candidates, hotfixes for specific versions
    - **Note**: Only create when you need to stabilize a release. Most releases can go directly from `master`
 
@@ -42,9 +42,11 @@ All feature work happens in short-lived branches that are merged back to `master
 
 - **Format**: `<type>/<descriptive-slug>`
 - **Slug requirements**:
-  - Lowercase letters, numbers, and hyphens only
+  - Lowercase letters, numbers, hyphens, and dots only
   - Descriptive and concise (e.g., `new-player-ui`, not `ui` or `new-feature`)
-  - No underscores or special characters
+  - Dots are allowed so version numbers can appear in a slug (e.g., `upstream-v0.11.0`)
+  - No underscores or other special characters
+  - A dot must sit between two letters/numbers: no leading, trailing, or doubled dots
 - **Examples**:
   - Γ£à `feature/new-player-ui`
   - Γ£à `fix/youtube-oauth-error`
@@ -55,6 +57,7 @@ All feature work happens in short-lived branches that are merged back to `master
   - Γ¥î `fix/bug_123` (underscore)
   - Γ¥î `new-feature` (missing type prefix)
   - Γ¥î `feature/new feature` (spaces)
+  - Γ¥î `feature/upstream-v0.11.0.` (trailing dot)
 
 ## Development Process
 
@@ -114,7 +117,7 @@ The `validate-branch-naming.yml` workflow automatically validates branch names o
 
 **What it checks:**
 - Branch name matches allowed patterns
-- Slug uses only lowercase, numbers, and hyphens
+- Slug uses only lowercase, numbers, hyphens, and dots
 - Proper type prefix is used
 
 ### Build and Test
