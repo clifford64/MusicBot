@@ -15,6 +15,7 @@ A Discord music bot you run yourself. Fork of [arif-banai/MusicBot](https://gith
 - A now-playing panel with buttons for pause, skip, volume and more
 - Queue, history and saved playlists
 - An optional [yt-dlp library](https://arif-banai.github.io/MusicBot/features/ytdlp-library/) for songs that won't stream
+- Optional [Spotify links](https://arif-banai.github.io/MusicBot/features/spotify/): plays each song from YouTube
 
 ## Running with Docker (recommended)
 
